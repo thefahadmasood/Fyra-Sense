@@ -1,0 +1,12 @@
+# Local telemetry — grows on every run; never commit.
+sense/libraries/runs.jsonl
+!sense/libraries/runs.seed.jsonl
+
+# Node
+node_modules/
+*.log
+
+# OS / editor scratch
+.DS_Store
+Thumbs.db
+*.swp

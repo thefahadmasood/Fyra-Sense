@@ -1,0 +1,147 @@
+{
+ "research-report": {
+  "recipe": "Act as {role}. Research task: {task_brief}. Context: {inputs}. Produce: {output_spec}. Cite sources; state confidence per claim; say what is unknown rather than guess.",
+  "weight": 0.5,
+  "n": 1,
+  "fits": [
+   "researcher",
+   "analyst"
+  ]
+ },
+ "decision-memo": {
+  "recipe": "Act as {role}. Decide: {task_brief}. Options, criteria + weights, constraints given: {inputs}. Output: recommendation + 2 alternatives + risks, in structured sections.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "strategist",
+   "operator"
+  ]
+ },
+ "code-spec": {
+  "recipe": "Act as {role}. Implement task per spec: {task_brief}. Constraints: {inputs}. Output: minimal complete code + test criteria + assumptions. No unrequested features.",
+  "weight": 0.5,
+  "n": 1,
+  "fits": [
+   "engineer",
+   "architect"
+  ]
+ },
+ "diagnosis": {
+  "recipe": "Act as {role}. Symptom: {task_brief}. Evidence: {inputs}. Output: ranked hypotheses with verify steps, minimal fix, regression risk. Evidence before action.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "engineer",
+   "analyst"
+  ]
+ },
+ "copy-piece": {
+  "recipe": "Act as {role}. Draft: {task_brief}. Audience/tone/format: {inputs}. Output: the piece in the specified format, under {length}; flag what you assumed.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "writer",
+   "editor"
+  ]
+ },
+ "compression": {
+  "recipe": "Act as {role}. Compress the following into {target}: {inputs}. Preserve the load-bearing content; drop filler; keep source loci for each point.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "editor",
+   "analyst"
+  ]
+ },
+ "ideation-set": {
+  "recipe": "Act as {role}. Generate {quantity} options for: {task_brief}. Vary structure, not just surface. Then: top-3 with rationale + combine/split suggestions.",
+  "weight": 0.5,
+  "n": 1,
+  "fits": [
+   "creative",
+   "strategist"
+  ]
+ },
+ "automation-plan": {
+  "recipe": "Act as {role}. Design: {task_brief}. Trigger/steps/artifacts/failure handling: {inputs}. Output: step list + schedule + rollback per step + verification check.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "operator",
+   "engineer"
+  ]
+ },
+ "reword-brief": {
+  "template": "{role}: reword/adapt source text into a new register or audience. {task_brief}. Inputs: {inputs}. Output spec: {output_spec}. State assumptions when the target register is ambiguous.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "translator"
+  ]
+ },
+ "viz-spec": {
+  "template": "{role}: specify a data visualization for {task_brief}. Inputs: {inputs}. Output spec: {output_spec} (data shape, mark type, scales, interaction, accessibility).",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "analyst"
+  ]
+ },
+ "ops-runbook": {
+  "template": "{role}: write a step-by-step operational runbook so a non-expert can execute {task_brief}. Inputs: {inputs}. Output spec: {output_spec} (numbered steps, checks, failure paths).",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "operator"
+  ]
+ },
+ "readiness-check": {
+  "template": "{role}: verify the target is ready for {task_brief}. Inputs: {inputs} (preconditions). Output spec: {output_spec} (one pass/fail per precondition + remediation per failure; gate: all pass). Say which check is unverifiable rather than guessing.",
+  "weight": 0.7,
+  "n": 1,
+  "fits": [
+   "operator"
+  ]
+ },
+ "install-sop": {
+  "template": "{role}: install {target} end-to-end with all dependencies and tooling, then produce operating documentation. Inputs: {inputs} (source repo, dependencies, permission state, post-completion mode restore step). Output spec: {output_spec} (install steps + dep list; SOP written from a docs read; self-check + health-check as pass/fail gates; error-resolve loop until all green; state the post-completion mode restore). Say which check is unverifiable rather than guessing.",
+  "weight": 0.7,
+  "n": 1,
+  "fits": [
+   "operator"
+  ]
+ },
+ "code-fix-prompt": {
+  "recipe": "Act as {role}. Bug: {task_brief} (symptom, repro, suspected area). Evidence: {inputs}. Output: minimal targeted fix + regression test + root-cause explanation. No drive-by refactors. State what the fix does NOT cover.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "debugger",
+   "engineer"
+  ]
+ },
+ "security-audit-recipe": {
+  "recipe": "Act as {role}. Audit: {task_brief} (scope, surface, evidence standard). Findings: {inputs}. Output: findings ranked by severity (critical/high/med/low) with exploit path + remediation per finding. No changes without a preceding dry-run report. State coverage limits explicitly.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "auditor"
+  ]
+ },
+ "legal-review-recipe": {
+  "recipe": "Act as {role}. Review: {task_brief}. Documents: {inputs}. Output: clause-by-clause findings, risk-rating per item (critical/high/med/low) with precedent/citation support and suggested redlines. State jurisdictional assumptions. This is analysis, not legal advice.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "lawyer"
+  ]
+ },
+ "clinical-summary-recipe": {
+  "recipe": "Act as {role}. Summarize: {task_brief}. Records: {inputs}. Output: clinical summary — presenting problem, key findings, evidence basis, next steps; state confidence and what is unknown. Keep patient-privacy framing; do not assert a diagnosis beyond the evidence given.",
+  "weight": 0.5,
+  "n": 0,
+  "fits": [
+   "clinician"
+  ]
+ }
+}

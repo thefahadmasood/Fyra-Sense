@@ -1,0 +1,697 @@
+{
+ "e": [
+  {
+   "from": "cat:research",
+   "to": "task:research-structured",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:research",
+   "to": "task:landscape-scan",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:research",
+   "to": "task:fact-check",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:research",
+   "to": "task:niche-research",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:coding",
+   "to": "task:feature-build",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:coding",
+   "to": "task:bug-fix",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:coding",
+   "to": "task:refactor",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:writing",
+   "to": "task:copy-draft",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:writing",
+   "to": "task:edit-reword",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:planning",
+   "to": "task:decision-analysis",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:planning",
+   "to": "task:roadmap",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:data",
+   "to": "task:data-inspect",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:data",
+   "to": "task:viz-build",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:summarization",
+   "to": "task:compress",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:summarization",
+   "to": "task:extract-facts",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:translation",
+   "to": "task:translate-adapt",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:translation",
+   "to": "task:register-shift",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:debugging",
+   "to": "task:diagnose",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:debugging",
+   "to": "task:root-cause",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:creative",
+   "to": "task:ideate",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:creative",
+   "to": "task:refine-creative",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:ops",
+   "to": "task:automation-design",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:ops",
+   "to": "task:runbook",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:ops",
+   "to": "task:channel-strategy",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:research-structured",
+   "to": "role:researcher",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:research-structured",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:landscape-scan",
+   "to": "role:researcher",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:fact-check",
+   "to": "role:researcher",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:niche-research",
+   "to": "role:researcher",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:niche-research",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:feature-build",
+   "to": "role:engineer",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:bug-fix",
+   "to": "role:engineer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:refactor",
+   "to": "role:engineer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:refactor",
+   "to": "role:architect",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:copy-draft",
+   "to": "role:writer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:edit-reword",
+   "to": "role:editor",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:edit-reword",
+   "to": "role:writer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:decision-analysis",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:roadmap",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:roadmap",
+   "to": "role:operator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:data-inspect",
+   "to": "role:analyst",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:viz-build",
+   "to": "role:analyst",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:compress",
+   "to": "role:editor",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:extract-facts",
+   "to": "role:editor",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:extract-facts",
+   "to": "role:analyst",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:translate-adapt",
+   "to": "role:translator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:register-shift",
+   "to": "role:translator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:register-shift",
+   "to": "role:writer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:diagnose",
+   "to": "role:engineer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:root-cause",
+   "to": "role:engineer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:root-cause",
+   "to": "role:analyst",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:ideate",
+   "to": "role:creative",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:refine-creative",
+   "to": "role:creative",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:refine-creative",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:automation-design",
+   "to": "role:operator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:automation-design",
+   "to": "role:engineer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:runbook",
+   "to": "role:operator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:channel-strategy",
+   "to": "role:strategist",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "task:channel-strategy",
+   "to": "role:operator",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:researcher",
+   "to": "recipe:research-report",
+   "w": 0.7,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:analyst",
+   "to": "recipe:research-report",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:strategist",
+   "to": "recipe:decision-memo",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:operator",
+   "to": "recipe:decision-memo",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:engineer",
+   "to": "recipe:code-spec",
+   "w": 0.7,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:architect",
+   "to": "recipe:code-spec",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:engineer",
+   "to": "recipe:diagnosis",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:analyst",
+   "to": "recipe:diagnosis",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:writer",
+   "to": "recipe:copy-piece",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:editor",
+   "to": "recipe:copy-piece",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:editor",
+   "to": "recipe:compression",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:analyst",
+   "to": "recipe:compression",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:creative",
+   "to": "recipe:ideation-set",
+   "w": 0.7,
+   "n": 1,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:strategist",
+   "to": "recipe:ideation-set",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:operator",
+   "to": "recipe:automation-plan",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:engineer",
+   "to": "recipe:automation-plan",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:analyst",
+   "to": "recipe:viz-spec",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:translator",
+   "to": "recipe:reword-brief",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:translator",
+   "to": "recipe:compression",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:translation",
+   "to": "task:edit-reword",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:creative",
+   "to": "recipe:copy-piece",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "role:operator",
+   "to": "recipe:ops-runbook",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:research",
+   "to": "task:purpose-alignment",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-18"
+  },
+  {
+   "from": "cat:ops",
+   "to": "task:readiness-check",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "task:readiness-check",
+   "to": "role:operator",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "role:operator",
+   "to": "recipe:readiness-check",
+   "w": 0.7,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "cat:ops",
+   "to": "task:tool-install-sop",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "task:tool-install-sop",
+   "to": "role:operator",
+   "w": 0.6,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "role:operator",
+   "to": "recipe:install-sop",
+   "w": 0.7,
+   "n": 1,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "cat:security",
+   "to": "task:audit",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "task:audit",
+   "to": "role:auditor",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "role:auditor",
+   "to": "recipe:security-audit-recipe",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "task:bug-fix",
+   "to": "role:debugger",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "role:debugger",
+   "to": "recipe:code-fix-prompt",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-19"
+  },
+  {
+   "from": "cat:legal",
+   "to": "task:legal-review",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  },
+  {
+   "from": "task:legal-review",
+   "to": "role:lawyer",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  },
+  {
+   "from": "role:lawyer",
+   "to": "recipe:legal-review-recipe",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  },
+  {
+   "from": "cat:healthcare",
+   "to": "task:clinical-summary",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  },
+  {
+   "from": "task:clinical-summary",
+   "to": "role:clinician",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  },
+  {
+   "from": "role:clinician",
+   "to": "recipe:clinical-summary-recipe",
+   "w": 0.5,
+   "n": 0,
+   "last": "2026-12-20"
+  }
+ ]
+}

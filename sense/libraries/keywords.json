@@ -1,0 +1,2358 @@
+{
+ "401": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "2008": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "find": {
+  "freq": 3,
+  "weight": 0.54,
+  "cats": [
+   "research",
+   "ops"
+  ],
+  "syns": [
+   "look up",
+   "dig into",
+   "hunt",
+   "search"
+  ]
+ },
+ "niche": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "research",
+   "ops"
+  ],
+  "syns": [
+   "market",
+   "segment"
+  ]
+ },
+ "research": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "research"
+  ]
+ },
+ "summarize": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "summarization"
+  ],
+  "syns": [
+   "tldr",
+   "digest",
+   "condense"
+  ]
+ },
+ "state": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "research"
+  ]
+ },
+ "compare": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": [
+   "versus",
+   "contrast"
+  ]
+ },
+ "sources": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "research"
+  ]
+ },
+ "verify": {
+  "freq": 0,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "survey": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "data"
+  ]
+ },
+ "build": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "ops",
+   "debugging",
+   "research"
+  ],
+  "syns": [
+   "make",
+   "create",
+   "develop",
+   "implement"
+  ]
+ },
+ "implement": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "coding"
+  ]
+ },
+ "refactor": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "bug": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "coding",
+   "debugging"
+  ]
+ },
+ "test": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "debugging"
+  ]
+ },
+ "api": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ],
+  "syns": [
+   "endpoint",
+   "service",
+   "rest"
+  ]
+ },
+ "function": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "coding"
+  ]
+ },
+ "component": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "coding"
+  ]
+ },
+ "script": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "coding",
+   "ops"
+  ]
+ },
+ "write": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "writing"
+  ]
+ },
+ "draft": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "writing"
+  ],
+  "syns": [
+   "write",
+   "sketch"
+  ]
+ },
+ "email": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "coding"
+  ]
+ },
+ "post": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "article": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "summarization"
+  ]
+ },
+ "tone": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "translation"
+  ],
+  "syns": [
+   "voice",
+   "style"
+  ]
+ },
+ "audience": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "writing"
+  ]
+ },
+ "copy": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "ops"
+  ]
+ },
+ "plan": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ]
+ },
+ "strategy": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ]
+ },
+ "roadmap": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ],
+  "syns": [
+   "plan",
+   "timeline"
+  ]
+ },
+ "decide": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ],
+  "syns": [
+   "choose",
+   "pick",
+   "decision"
+  ]
+ },
+ "tradeoff": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ]
+ },
+ "milestone": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ]
+ },
+ "goal": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning"
+  ]
+ },
+ "prioritize": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ],
+  "syns": [
+   "priority",
+   "order",
+   "sort"
+  ]
+ },
+ "analyze": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "data",
+   "research"
+  ],
+  "syns": [
+   "examine",
+   "inspect",
+   "review"
+  ]
+ },
+ "dataset": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "chart": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "trend": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "data"
+  ]
+ },
+ "correlation": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "data"
+  ]
+ },
+ "csv": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "metrics": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "data"
+  ]
+ },
+ "statistics": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "data"
+  ]
+ },
+ "tldr": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "digest": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "condense": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ],
+  "syns": [
+   "tldr",
+   "digest"
+  ]
+ },
+ "extract": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "translate": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "rewrite": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "translation",
+   "writing"
+  ]
+ },
+ "simplify": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ],
+  "syns": [
+   "plain",
+   "explain"
+  ]
+ },
+ "adapt": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "locale": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "translation"
+  ]
+ },
+ "register": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "translation"
+  ]
+ },
+ "error": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "crash": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "debugging",
+   "research"
+  ],
+  "syns": [
+   "breaks",
+   "dies"
+  ]
+ },
+ "fails": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "debug": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "stacktrace": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "reproduce": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "trace": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "brainstorm": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "creative"
+  ],
+  "syns": [
+   "ideate",
+   "think up",
+   "ideas"
+  ]
+ },
+ "creative": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "creative"
+  ]
+ },
+ "name": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "creative"
+  ]
+ },
+ "story": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "ideas": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "variations": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "creative"
+  ]
+ },
+ "concept": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ],
+  "syns": [
+   "idea",
+   "notion"
+  ]
+ },
+ "automate": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": [
+   "cron",
+   "workflow",
+   "bot",
+   "automation"
+  ]
+ },
+ "automation": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "cron": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "pipeline": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "deploy": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "debugging"
+  ]
+ },
+ "schedule": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "workflow": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "ops"
+  ]
+ },
+ "monetization": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "revenue": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "ops"
+  ]
+ },
+ "monetize": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "ops"
+  ],
+  "syns": [
+   "monetization"
+  ]
+ },
+ "asap": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "planning",
+   "ops"
+  ]
+ },
+ "target": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "planning",
+   "data"
+  ],
+  "syns": [
+   "goal"
+  ]
+ },
+ "youtube": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "channel": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "faceless": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "creative"
+  ]
+ },
+ "content": {
+  "freq": 0,
+  "weight": 0.5,
+  "cats": [
+   "ops",
+   "writing"
+  ]
+ },
+ "video": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "creative"
+  ]
+ },
+ "react": {
+  "freq": 2,
+  "weight": 0.56,
+  "cats": [
+   "coding"
+  ]
+ },
+ "dashboard": {
+  "freq": 2,
+  "weight": 0.56,
+  "cats": [
+   "coding"
+  ]
+ },
+ "github": {
+  "freq": 3,
+  "weight": 0.56,
+  "cats": [
+   "coding"
+  ]
+ },
+ "activity": {
+  "freq": 2,
+  "weight": 0.56,
+  "cats": [
+   "coding"
+  ]
+ },
+ "dark": {
+  "freq": 2,
+  "weight": 0.56,
+  "cats": [
+   "coding"
+  ]
+ },
+ "lisbon": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "research"
+  ]
+ },
+ "moving": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "relocating": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "coffee": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "creative"
+  ]
+ },
+ "shop": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "creative"
+  ]
+ },
+ "board": {
+  "freq": 3,
+  "weight": 0.54,
+  "cats": [
+   "creative",
+   "ops"
+  ]
+ },
+ "game": {
+  "freq": 3,
+  "weight": 0.56,
+  "cats": [
+   "creative"
+  ]
+ },
+ "library": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "creative"
+  ]
+ },
+ "studio": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "planning"
+  ]
+ },
+ "buy": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "planning"
+  ]
+ },
+ "rent": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "planning"
+  ]
+ },
+ "numbers": {
+  "freq": 3,
+  "weight": 0.54,
+  "cats": [
+   "planning",
+   "summarization"
+  ]
+ },
+ "commit": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "planning",
+   "research"
+  ]
+ },
+ "cold": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "shower": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "sleep": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "data"
+  ]
+ },
+ "evidence": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "relocation": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "work": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "open": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "llm": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "learn": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "banks": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "fault": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "cli": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "rename": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "mp3": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "tags": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "artist": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "auth": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "debugging"
+  ]
+ },
+ "module": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "providers": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "python": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "debugging"
+  ]
+ },
+ "zip": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "screenshots": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "nightly": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "rest": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "todo": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "sqlite": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "coding"
+  ]
+ },
+ "linkedin": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "coding": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "thirty-five": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "decline": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "freelance": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "planning"
+  ]
+ },
+ "firm": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "meeting": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "notes": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "team": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "thank-you": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "card": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "mentor": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "warm": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "cover": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "letter": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "data": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "finance": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "writing"
+  ]
+ },
+ "job": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "writing",
+   "ops"
+  ]
+ },
+ "ninety": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "design": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "clients": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "space": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "planning"
+  ]
+ },
+ "school": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "certification": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "career": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "decision": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "planning"
+  ]
+ },
+ "backlog": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "ship": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "critical": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "cloud": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "ml": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "security": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "order": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "sales": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "product": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "trending": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "responses": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "running": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "times": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "plateau": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "correlate": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "screen": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "watch": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "outliers": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "grades": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "sheet": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "students": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "data"
+  ]
+ },
+ "pdf": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "pages": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "thread": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "bullets": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "whitepaper": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "investors": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "one-pager": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "facts": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "lecture": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "transcript": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "quiz": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "summarization"
+  ]
+ },
+ "technical": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "doc": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "parents": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "jargon": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "japanese": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "casual": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "contract": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "clause": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "trap": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "blog": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "twitter": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "tweets": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "resignation": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "reword": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ],
+  "syns": [
+   "rephrase",
+   "restate",
+   "rewrite"
+  ]
+ },
+ "professional": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "translation"
+  ]
+ },
+ "ci": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "locally": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "upload": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "files": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "loop": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "update": {
+  "freq": 3,
+  "weight": 0.54,
+  "cats": [
+   "debugging",
+   "research"
+  ]
+ },
+ "strings": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "stale": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "slow": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ],
+  "syns": [
+   "lag",
+   "sluggish"
+  ]
+ },
+ "performance": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "minutes": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "debugging"
+  ]
+ },
+ "robot": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "retire": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "words": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "podcast": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "gardening": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "beginners": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "mobile": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "puzzle": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "brand": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "voice": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "bakery": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "funny": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "trust": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "creative"
+  ]
+ },
+ "weekly": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "report": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "paste": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "scrape": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "ping": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "cuts": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "captions": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "platforms": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "runbook": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": [
+   "sop"
+  ]
+ },
+ "app": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "monday": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "morning": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "time": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "fix": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "debugging"
+  ],
+  "syns": [
+   "patch",
+   "repair"
+  ]
+ },
+ "code": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "coding"
+  ],
+  "syns": [
+   "snippet",
+   "program"
+  ]
+ },
+ "compress": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "summarization"
+  ],
+  "syns": [
+   "shorten",
+   "trim"
+  ]
+ },
+ "resolve": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "scope": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "canonical": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "subagent": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "ops",
+   "planning"
+  ]
+ },
+ "launch": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "planning"
+  ]
+ },
+ "wire": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "coding"
+  ]
+ },
+ "agent": {
+  "freq": 3,
+  "weight": 0.58,
+  "cats": [
+   "coding",
+   "ops",
+   "research"
+  ]
+ },
+ "install": {
+  "freq": 1,
+  "weight": 0.56,
+  "cats": [
+   "ops"
+  ]
+ },
+ "mcp": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "coding",
+   "ops",
+   "research"
+  ]
+ },
+ "docs": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "health": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "tool": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "coding",
+   "ops",
+   "research"
+  ]
+ },
+ "repo": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "research",
+   "coding"
+  ]
+ },
+ "browser": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "coding",
+   "research"
+  ]
+ },
+ "paid": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "remove": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "miss": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "add": {
+  "freq": 2,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "reason": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ]
+ },
+ "candidate": {
+  "freq": 3,
+  "weight": 0.64,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "list": {
+  "freq": 4,
+  "weight": 0.66,
+  "cats": [
+   "research",
+   "ops"
+  ]
+ },
+ "crw": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "close": {
+  "freq": 2,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "research"
+  ]
+ },
+ "skill": {
+  "freq": 4,
+  "weight": 0.54,
+  "cats": [
+   "coding",
+   "ops",
+   "research",
+   "planning"
+  ]
+ },
+ "dry": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ]
+ },
+ "run": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops",
+   "debugging"
+  ]
+ },
+ "ceiling": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "planning"
+  ]
+ },
+ "ready": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "live": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "ops"
+  ]
+ },
+ "task": {
+  "freq": 1,
+  "weight": 0.54,
+  "cats": [
+   "ops",
+   "planning"
+  ]
+ },
+ "dbos": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "restate": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "hatchet": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "prefect": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "windmill": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "kestra": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "inngest": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "temporal": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "trigger": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "save": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "mirror": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "proceed": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "folder": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "linx": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "ops"
+  ],
+  "syns": []
+ },
+ "protocol": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research",
+   "coding"
+  ],
+  "syns": []
+ },
+ "firecrawl": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "exa": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "tavily": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "crewai": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "swarm": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "sdk": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "agents": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "claude": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "research"
+  ],
+  "syns": []
+ },
+ "mark": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "finished": {
+  "freq": 1,
+  "weight": 0.52,
+  "cats": [
+   "ops"
+  ],
+  "syns": []
+ },
+ "legal": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "legal"
+  ],
+  "syns": []
+ },
+ "compliance": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "legal"
+  ],
+  "syns": []
+ },
+ "liability": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "legal"
+  ],
+  "syns": []
+ },
+ "jurisdiction": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "legal"
+  ],
+  "syns": []
+ },
+ "precedent": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "legal"
+  ],
+  "syns": []
+ },
+ "clinical": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "healthcare"
+  ],
+  "syns": []
+ },
+ "patient": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "healthcare"
+  ],
+  "syns": []
+ },
+ "medication": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "healthcare"
+  ],
+  "syns": []
+ },
+ "diagnosis": {
+  "freq": 1,
+  "weight": 0.5,
+  "cats": [
+   "healthcare"
+  ],
+  "syns": []
+ }
+}

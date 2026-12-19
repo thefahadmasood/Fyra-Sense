@@ -1,0 +1,163 @@
+{
+ "byCanonical": {
+  "find": [
+   "look up",
+   "dig into",
+   "hunt",
+   "search"
+  ],
+  "compare": [
+   "versus",
+   "contrast"
+  ],
+  "build": [
+   "make",
+   "create",
+   "develop",
+   "implement"
+  ],
+  "fix": [
+   "patch",
+   "repair"
+  ],
+  "code": [
+   "program",
+   "snippet"
+  ],
+  "api": [
+   "endpoint",
+   "service"
+  ],
+  "draft": [
+   "sketch"
+  ],
+  "tone": [
+   "style"
+  ],
+  "decide": [
+   "choose",
+   "pick",
+   "decision"
+  ],
+  "prioritize": [
+   "priority",
+   "sort"
+  ],
+  "roadmap": [
+   "timeline"
+  ],
+  "analyze": [
+   "examine",
+   "inspect",
+   "review"
+  ],
+  "summarize": [],
+  "compress": [
+   "shorten",
+   "trim"
+  ],
+  "reword": [
+   "rephrase",
+   "restate",
+   "rewrite"
+  ],
+  "simplify": [
+   "plain",
+   "explain"
+  ],
+  "crash": [
+   "breaks",
+   "dies"
+  ],
+  "slow": [
+   "lag",
+   "sluggish"
+  ],
+  "brainstorm": [
+   "ideate",
+   "think up",
+   "ideas"
+  ],
+  "concept": [
+   "idea",
+   "notion"
+  ],
+  "automate": [
+   "bot",
+   "automation"
+  ],
+  "niche": [
+   "market",
+   "segment"
+  ],
+  "monetize": [
+   "monetization"
+  ],
+  "condense": [
+   "tldr",
+   "digest"
+  ],
+  "target": [
+   "goal"
+  ],
+  "runbook": [
+   "sop",
+   "standard operating procedure",
+   "procedural"
+  ]
+ },
+ "byVariant": {
+  "look up": "find",
+  "dig into": "find",
+  "hunt": "find",
+  "versus": "compare",
+  "contrast": "compare",
+  "make": "build",
+  "create": "build",
+  "develop": "build",
+  "patch": "fix",
+  "repair": "fix",
+  "program": "code",
+  "snippet": "code",
+  "endpoint": "api",
+  "service": "api",
+  "sketch": "draft",
+  "style": "tone",
+  "choose": "decide",
+  "pick": "decide",
+  "priority": "prioritize",
+  "sort": "prioritize",
+  "timeline": "roadmap",
+  "examine": "analyze",
+  "inspect": "analyze",
+  "review": "analyze",
+  "shorten": "compress",
+  "trim": "compress",
+  "rephrase": "reword",
+  "restate": "reword",
+  "plain": "simplify",
+  "explain": "simplify",
+  "breaks": "crash",
+  "dies": "crash",
+  "lag": "slow",
+  "sluggish": "slow",
+  "ideate": "brainstorm",
+  "think up": "brainstorm",
+  "idea": "concept",
+  "notion": "concept",
+  "bot": "automate",
+  "market": "niche",
+  "segment": "niche",
+  "search": "find",
+  "automation": "automate",
+  "monetization": "monetize",
+  "decision": "decide",
+  "rewrite": "reword",
+  "implement": "build",
+  "tldr": "condense",
+  "digest": "condense",
+  "ideas": "brainstorm",
+  "goal": "target"
+ },
+ "note": "synonym layer: raw variants resolve to canonical keyword; per-user variance -> curation report-only, no auto-prune"
+}

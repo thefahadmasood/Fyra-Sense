@@ -1,0 +1,42 @@
+{
+  "arcs": [
+    {
+      "trigger": ["bug", "fix", "error"],
+      "resolution": {
+        "cat": "coding",
+        "task": "bug-fix",
+        "role": "debugger",
+        "recipe": "code-fix-prompt"
+      },
+      "cofires": ["suggest_test_plan"],
+      "confidence": 1.0
+    },
+    {
+      "trigger": ["audit", "review", "security"],
+      "resolution": {
+        "cat": "security",
+        "task": "audit",
+        "role": "auditor",
+        "recipe": "security-audit-recipe"
+      },
+      "cofires": ["enable_dry_run_mode"],
+      "confidence": 0.95
+    }
+  ],
+  "cofires": {
+    "suggest_test_plan": "Append a section asking for a comprehensive test plan to verify the fix.",
+    "enable_dry_run_mode": "Inject a constraint that no changes should be applied without a preceding dry run report."
+  },
+  "lateral_gates": [
+    {
+      "if": "cat:coding",
+      "boost": {
+        "role:architect": 0.2,
+        "role:debugger": 0.3
+      },
+      "damp": {
+        "role:poet": -0.5
+      }
+    }
+  ]
+}

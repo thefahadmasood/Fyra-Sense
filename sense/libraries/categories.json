@@ -1,0 +1,15 @@
+{
+  "research":      {"desc": "information gathering, synthesis, fact verification", "seed": true},
+  "coding":        {"desc": "software building, features, code quality", "seed": true},
+  "writing":       {"desc": "copy, prose, structured text production", "seed": true},
+  "planning":      {"desc": "strategy, decisions, roadmaps, prioritization", "seed": true},
+  "data":          {"desc": "data analysis, visualization, statistics", "seed": true},
+  "summarization": {"desc": "compression, extraction, TL;DR", "seed": true},
+  "translation":   {"desc": "register shifts, cross-language, simplification", "seed": true},
+  "debugging":     {"desc": "diagnosis, root-cause, failure investigation", "seed": true},
+  "creative":      {"desc": "brainstorming, naming, storytelling, ideation", "seed": true},
+  "ops":           {"desc": "automation, pipelines, deployment, channel operations", "seed": true},
+  "legal":         {"desc": "citation hierarchy, contract review, risk-rating", "seed": false},
+  "healthcare":    {"desc": "clinical summary, patient privacy, evidence-based", "seed": false},
+  "security":      {"desc": "threat modeling, vulnerability audit, incident triage", "seed": false}
+}

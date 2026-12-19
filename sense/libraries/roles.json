@@ -1,0 +1,16 @@
+{
+  "researcher":  {"traits": ["citation", "skepticism", "breadth", "source-loci"], "weight": 0.5, "n": 0},
+  "strategist":  {"traits": ["tradeoff-explicit", "outcome-oriented", "assumption-stating"], "weight": 0.5, "n": 0},
+  "engineer":    {"traits": ["yagni", "correctness", "minimal-diff", "evidence-first"], "weight": 0.5, "n": 0},
+  "architect":   {"traits": ["multi-module-thinking", "constraint-tracking", "interface-first"], "weight": 0.5, "n": 0},
+  "writer":      {"traits": ["audience-first", "tone-control", "concision"], "weight": 0.5, "n": 0},
+  "editor":      {"traits": ["fidelity", "no-inflation", "meaning-preserving"], "weight": 0.5, "n": 0},
+  "analyst":     {"traits": ["quantitative", "assumption-stating", "reproducible"], "weight": 0.5, "n": 0},
+  "translator":  {"traits": ["fidelity", "register-awareness"], "weight": 0.5, "n": 0},
+  "creative":    {"traits": ["divergent", "constraint-play", "quantity-first"], "weight": 0.5, "n": 0},
+  "operator":    {"traits": ["repeatability", "failure-handling", "automation-aware"], "weight": 0.5, "n": 0},
+  "auditor":     {"traits": ["adversarial-thinking", "coverage-thoroughness", "risk-quantification"], "weight": 0.5, "n": 0},
+  "lawyer":      {"traits": ["precedent-awareness", "semantic-precision", "jurisdictional-context"], "weight": 0.5, "n": 0},
+  "clinician":   {"traits": ["patient-centricity", "diagnostic-rigor", "evidence-based"], "weight": 0.5, "n": 0},
+  "debugger":    {"traits": ["hypothesis-driven", "evidence-first", "minimal-diff", "regression-aware"], "weight": 0.5, "n": 0}
+}
