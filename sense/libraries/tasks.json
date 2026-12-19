@@ -28,5 +28,7 @@
  "tool-install-sop":    {"cat": "ops", "weight": 0.5, "n": 0, "brief": "target tool + source repo, install + deps + MCP/tool wiring, docs read for operating info, SOP artifact for max benefit, self-check + health-check gates, error-resolve loop until all green, permission state, post-completion handback step"},
   "audit":               {"cat": "security", "weight": 0.5, "n": 0, "brief": "scope, surface, evidence standard, findings ranked by severity + remediation, no changes without dry-run report"},
   "legal-review":        {"cat": "legal", "weight": 0.5, "n": 0, "brief": "document/clause, question, jurisdiction, risk-rating per item + precedent/citation support, stated assumptions; analysis, not legal advice"},
-  "clinical-summary":    {"cat": "healthcare", "weight": 0.5, "n": 0, "brief": "patient context, presenting problem, key findings, evidence basis, next steps; confidence + unknowns stated; privacy framing; no diagnosis beyond given evidence"}
+  "clinical-summary":    {"cat": "healthcare", "weight": 0.5, "n": 0, "brief": "patient context, presenting problem, key findings, evidence basis, next steps; confidence + unknowns stated; privacy framing; no diagnosis beyond given evidence"},
+  "governance-task":    {"cat": "ops", "weight": 0.5, "n": 0, "brief": "system, task scope, journal-first protocol, artifact movement, gate/receipt verification"},
+  "reverse-engineer":   {"cat": "research", "weight": 0.5, "n": 0, "brief": "target artifact/repo, distillation goals, REA standard (inspect inventory -> analyze -> distill), no external deps"}
 }

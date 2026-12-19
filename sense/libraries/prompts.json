@@ -144,4 +144,23 @@
    "clinician"
   ]
  }
+,
+ "atlas-governance-recipe": {
+  "recipe": "Act as Authority (atlas:a). Execute governed task: {task_brief}. Context: {inputs}. Protocol: journal-first (JRNL_AUTH/MGMT/EXCN/ASRC), artifact-per-hop movement via scope/tracker/manifest. Output: journal entry + scope/tracker artifact + handoff to subagent (B/C/D) via atlas-run skill.",
+  "weight": 0.8,
+  "n": 0,
+  "fits": [
+   "operator",
+   "architect"
+  ]
+ },
+ "rea-distillation-recipe": {
+  "recipe": "Act as {role}. Reverse engineer: {task_brief}. Target: {inputs}. Protocol: REA (inspect inventory -> analyze -> distill). Output: in-house re-implementation with zero external runtime dependencies + evidence-receipt manifest. State coverage limits and unverifiable sections.",
+  "weight": 0.8,
+  "n": 0,
+  "fits": [
+   "researcher",
+   "engineer"
+  ]
+ }
 }

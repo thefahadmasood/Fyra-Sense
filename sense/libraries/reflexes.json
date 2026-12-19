@@ -21,11 +21,35 @@
       },
       "cofires": ["enable_dry_run_mode"],
       "confidence": 0.95
+    },
+    {
+      "trigger": ["governance", "atlas", "journal"],
+      "resolution": {
+        "cat": "ops",
+        "task": "governance-task",
+        "role": "operator",
+        "recipe": "ops-runbook"
+      },
+      "cofires": ["enforce_journal_first"],
+      "confidence": 1.0
+    },
+    {
+      "trigger": ["reverse", "engineer", "rea", "distill"],
+      "resolution": {
+        "cat": "research",
+        "task": "reverse-engineer",
+        "role": "researcher",
+        "recipe": "research-report"
+      },
+      "cofires": ["rea_standard_protocol"],
+      "confidence": 1.0
     }
   ],
   "cofires": {
     "suggest_test_plan": "Append a section asking for a comprehensive test plan to verify the fix.",
-    "enable_dry_run_mode": "Inject a constraint that no changes should be applied without a preceding dry run report."
+    "enable_dry_run_mode": "Inject a constraint that no changes should be applied without a preceding dry run report.",
+    "enforce_journal_first": "Enforce the journal-first protocol: every journal entry must precede the artifact movement it documents.",
+    "rea_standard_protocol": "Apply REA standard: inspect inventory -> analyze -> distill into in-house re-implementation with zero external runtime dependencies."
   },
   "lateral_gates": [
     {
@@ -36,6 +60,15 @@
       },
       "damp": {
         "role:poet": -0.5
+      }
+    },
+    {
+      "if": "cat:ops",
+      "boost": {
+        "role:operator": 0.4
+      },
+      "damp": {
+        "role:creative": -0.3
       }
     }
   ]
